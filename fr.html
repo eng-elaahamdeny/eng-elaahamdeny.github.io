@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elaa Hamdani, portfolio d'ingénieure</title>
+<meta name="description" content="Élève ingénieure en instrumentation et maintenance industrielle. Projets de simulation, CFAO et IA. À la recherche d'un PFE à partir de février 2027.">
+<link rel="canonical" href="https://eng-elaahamdeny.github.io/fr.html">
+<link rel="alternate" hreflang="en" href="https://eng-elaahamdeny.github.io/"><link rel="alternate" hreflang="fr" href="https://eng-elaahamdeny.github.io/fr.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Elaa Hamdani, portfolio d'ingénieure"><meta property="og:description" content="Simulation, CFAO et IA pour l'industrie"><meta property="og:url" content="https://eng-elaahamdeny.github.io/fr.html"><meta property="og:image" content="https://eng-elaahamdeny.github.io/aircraft.jpg">
+<meta name="theme-color" content="#f9efe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a8244b'/%3E%3Cpath d='M16 4l2 8 12 5v3l-12-2-1 7 4 3H11l4-3-1-7-12 2v-3l12-5z' fill='white'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--rose:#a8244b;--brown:#4c2e20;--pale:#f9dfde;--paper:#f9efe8;--ink:#1c1412;--soft:#6b5248;--line:#e3c5c2}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:116%;font-weight:650;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(29px,4vw,44px);color:var(--rose)}h3{color:var(--brown)}footer h2{color:#fff}h3{font-size:clamp(21px,2.3vw,27px)}
+p{margin:0;max-width:66ch}a{color:var(--rose);text-underline-offset:4px;text-decoration-thickness:1px}figure{margin:0}img{display:block;width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}.band{padding-block:clamp(52px,7vw,96px)}.soft{color:var(--soft)}.paper{background:var(--paper)}
+figcaption{font-size:15px;line-height:1.45;color:var(--soft);margin-top:10px}
+.top{background:var(--paper);position:relative;isolation:isolate;overflow:hidden}#flow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;mask:linear-gradient(90deg,#0004 0 30%,#000 55%),linear-gradient(#000 45%,#0002 62%);mask-composite:intersect}.top h1,.top .lead{color:var(--brown)}.top nav a{color:var(--brown)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:14px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:16px}nav a:hover{text-decoration:underline}nav a:last-child{margin-left:auto;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(16px,3vw,40px) clamp(40px,5vw,72px)}
+h1{font-size:clamp(40px,5.2vw,66px)}.lead{font-size:clamp(19px,1.8vw,22px);line-height:1.45;margin-top:20px}.av{margin-top:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btns a{min-height:48px;padding:0 22px;display:flex;align-items:center;text-decoration:none;font-weight:600;border:1.5px solid var(--rose);color:var(--rose);background:var(--paper);border-radius:24px}.btns a:first-child{background:var(--rose);color:#fff}.open{display:inline-block;background:var(--brown);color:#fff;font-weight:600;font-size:16px;line-height:1.35;padding:7px 16px;border-radius:18px;margin-top:18px}
+#plane{display:block;width:100%;height:auto}.top figcaption{color:var(--soft)}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;font-weight:600}.ctl output{font-size:24px;font-stretch:116%;min-width:3.4em;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;accent-color:var(--rose);cursor:ew-resize;margin:0}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 14px}.res div{border-top:1.5px solid #c58692;padding-top:8px}.res dt{font-size:14px}.res dd{margin:0;font-size:clamp(20px,2.2vw,27px);font-weight:600;font-variant-numeric:tabular-nums}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px clamp(24px,5vw,72px);align-items:end}.intro p+p{margin-top:10px}
+.chain{list-style:none;padding:0;margin:clamp(28px,4vw,48px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.chain img{aspect-ratio:3/2;object-fit:cover}.chain h3{font-size:20px;margin-top:16px}.chain p{margin-top:6px}
+.cfd{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,1fr);gap:24px;margin-top:clamp(28px,4vw,48px)}.cfd img{aspect-ratio:auto}
+.p{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,80px)}.p.r{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.p.r>figure{order:2}.p p{margin-top:14px}.p,.p.r{background:#fff;border:1px solid #efd9d2;border-radius:8px;padding:clamp(16px,2.6vw,32px);margin-top:24px}
+.shot{border:1px solid var(--line)}.night{background:#04040d;padding:clamp(16px,3vw,32px)}.night img{border-radius:50%;max-width:420px;margin:auto}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}.more article{background:#fff;border:1px solid #efd9d2;border-radius:8px;padding:clamp(16px,2.6vw,32px)}.more h3{font-size:20px}.more p{margin-top:8px}
+.xp{margin-top:clamp(24px,4vw,44px)}.xp article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,7fr);gap:6px 32px;padding:24px 0;border-top:1.5px solid var(--line)}.xp h3{font-size:22px}
+.pale{background:var(--pale)}.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(24px,5vw,72px);margin-top:clamp(24px,4vw,44px)}.sk h3{font-size:20px;margin-bottom:8px;color:var(--brown)}
+footer{background:#362219;color:#fff}footer a{color:#fff}footer p{margin-top:18px}.mail{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:28px}.mail a{font-size:clamp(19px,2.6vw,30px);font-weight:600;overflow-wrap:anywhere}
+button{font:600 16px Archivo,Arial,sans-serif;min-height:48px;padding:0 22px;background:#fff;color:var(--brown);border:0;border-radius:24px;cursor:pointer}.ln{display:flex;gap:28px;margin-top:20px}.ln a{min-height:44px;display:flex;align-items:center}
+@media(max-width:860px){.hero,.intro,.cfd,.p,.p.r,.xp article{grid-template-columns:minmax(0,1fr)}.p.r>figure{order:0}}
+@media(max-width:700px){#flow{opacity:.4;mask:none}.chain,.more,.sk{grid-template-columns:minmax(0,1fr)}nav a:last-child{margin-left:0}}
+@media(max-width:480px){.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><svg id="flow" viewBox="0 0 1280 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div class="w">
+<nav aria-label="Navigation principale"><a href="#projects">Projets</a><a href="#experience">Expériences</a><a href="#skills">Compétences</a><a href="#contact">Contact</a><a href="./" lang="en">English</a></nav>
+<div class="hero"><div><h1>Elaa Hamdani</h1>
+<p class="open">Disponible pour un PFE dès février 2027</p>
+<p class="lead">Je simule des systèmes physiques, j'automatise des outils d'ingénierie avec Python et j'applique l'IA à des problèmes industriels.</p>
+<p class="av">Élève ingénieure en dernière année d'Instrumentation et Maintenance Industrielle à l'INSAT, en Tunisie. Je recherche un stage de fin d'études (PFE) dans tout pays, avec des dates flexibles.</p>
+<div class="btns"><a href="#contact">Me contacter</a><a href="https://github.com/eng-elaahamdeny">GitHub</a><a href="https://www.linkedin.com/in/elaa-hamdani">LinkedIn</a></div></div>
+<figure><svg id="plane" viewBox="-32 -12 64 26" role="img" aria-label="Avion vu de dessus ; ses ailes suivent l'envergure choisie">
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#5b3a2b"/><stop offset=".45" stop-color="#a9806a"/><stop offset="1" stop-color="#4c2e20"/></linearGradient></defs>
+<g stroke="#a8244b" stroke-width=".25" stroke-linejoin="round"><path id="wl" fill="#f3c9cc"/><path id="wr" fill="#f9dfde"/></g>
+<path d="M-.7 7.5-5.6 11.6-5.6 13-.4 11.2ZM.7 7.5 5.6 11.6 5.6 13 .4 11.2Z" fill="#7c5d49"/><path d="M0-10.6C1.1-9.4 1.35-7 1.35-4.5L1.2 4 .55 11.8Q0 12.6-.55 11.8L-1.2 4-1.35-4.5C-1.35-7-1.1-9.4 0-10.6Z" fill="url(#m)"/><path id="dim" stroke="#4c2e20" stroke-width=".12" fill="none"/></svg>
+<div class="ctl"><label for="span">Envergure</label><input id="span" type="range" min="20" max="60" value="40" autocomplete="off"><output id="so" for="span">40 m</output></div>
+<dl class="res"><div><dt>Surface alaire</dt><dd id="rs">120 m²</dd></div><div><dt>Allongement</dt><dd id="ra">13,3</dd></div><div><dt>Traînée</dt><dd id="rd">9,89 kN</dd></div><div><dt>Finesse</dt><dd id="rl">18,2</dd></div></dl>
+<figcaption>Déplacez le curseur. Ce sont les équations de mon script Python qui pilote un modèle CATIA V5, à 70 m/s avec une corde constante de 3 m. Le dessin est simplifié.</figcaption></figure></div></div></header>
+<main id="projects">
+<section class="band"><div class="w"><div class="intro"><h2>Un profil d'aile, de l'écoulement à l'usinage</h2><div><p>J'ai travaillé sur le NACA 4412, un profil utilisé pour les avions légers et les pales d'éoliennes, dans deux projets d'équipe à l'INSAT. Le premier couvre la conception, l'usinage et le calcul de résistance d'une pale en numérique. Le second simule l'air autour du profil, pour des angles d'attaque de 0° à 10°.</p><p class="soft">CATIA V5, GAMBIT, ANSYS Fluent</p></div></div>
+<ol class="chain"><li><img src="blade-model.jpg" width="1200" height="800" alt="Section de pale en 3D dans CATIA V5"><h3>Concevoir</h3><p>Modèle 3D reconstruit à partir des coordonnées du profil, avec un dessin coté.</p></li>
+<li><img src="blade-machining.jpg" width="865" height="680" alt="Fraise suivant une trajectoire verte sur la pale"><h3>Usiner</h3><p>Trajectoire d'une fraise de 10 mm, rejouée sur 751 positions : 2 min 8 s d'usinage.</p></li>
+<li><img src="blade-stress.jpg" width="1200" height="800" alt="Maillage éléments finis de la pale sous charge répartie, avec l'échelle des contraintes"><h3>Vérifier</h3><p>Calcul par éléments finis sous charge : la contrainte de Von Mises atteint 124 MPa au maximum.</p></li></ol>
+<div class="cfd"><figure><img src="airfoil-pressure.jpg" width="1400" height="608" alt="Carte de pression autour du profil : dépression en bleu au-dessus, surpression en rouge au bord d'attaque"><figcaption>Pression autour du profil dans Fluent, en pascals. La dépression au-dessus, en bleu, crée la portance.</figcaption></figure>
+<figure><img src="airfoil-mesh.jpg" width="1200" height="617" alt="Maillage structuré autour du profil"><figcaption>Maillage de 14 400 cellules réalisé dans GAMBIT, resserré près de la paroi. Modèle de turbulence : Spalart-Allmaras.</figcaption></figure></div></div></section>
+<section class="band paper"><div class="w"><h2>IA et automatisation pour l'ingénierie</h2>
+<article class="p"><figure class="shot"><img src="solar-app.jpg" width="1400" height="773" alt="L'application Solar Panel Inspector encadrant un défaut électrique jugé critique"></figure><div><h3>Détecter les défauts des panneaux solaires</h3>
+<p>Le technicien charge la photo d'un panneau. L'application identifie son état, encadre la zone abîmée et indique le niveau de danger. Projet en binôme.</p>
+<p>Nous avons adapté MobileNetV2 à six états de panneau avec 7 547 images. Il atteint 87,47 % de bonnes réponses sur le jeu de validation. Les positions GPS sont simulées.</p>
+<p class="soft">TensorFlow, OpenCV, Tkinter</p><p><a href="https://github.com/eng-elaahamdeny/solar-farm-drone-inspection">Voir le code solaire sur GitHub</a></p></div></article>
+<article class="p r"><figure><img src="aircraft.jpg" width="1200" height="538" alt="Drone gris à longues ailes, modélisé dans CATIA V5"></figure><div><h3>Un avion CATIA que Python redimensionne</h3>
+<p>On saisit une envergure et le script met à jour le modèle 3D. Il recalcule ensuite la traînée, la portance et la finesse, puis balaie les vitesses de 30 à 120 m/s.</p>
+<p class="soft">CATIA V5, Python, win32com, NumPy</p><p><a href="https://github.com/eng-elaahamdeny/catia-aircraft-code">Voir le code de l'avion sur GitHub</a></p></div></article>
+<article class="p"><figure class="night"><img src="weather.jpg" width="680" height="680" alt="Globe centré sur l'Afrique et l'Europe, coloré selon le géopotentiel"></figure><div><h3>Un réseau de neurones pour la météo à six heures</h3>
+<p>La Terre devient un graphe de 65 160 points reliés. Un réseau à trois couches apprend, sur trois mois de données ERA5, comment l'atmosphère évolue d'un instant à l'autre. C'est un prototype, pas encore testé sur une période distincte.</p>
+<p class="soft">PyTorch Geometric, xarray, Plotly. Image : données ERA5 à 500 hPa, 1er janvier 2020.</p><p><a href="https://github.com/eng-elaahamdeny/neural-weather-emulator">Voir le code météo sur GitHub</a></p></div></article>
+<div class="more"><article><h3>Comparaison de huit classifieurs d'images</h3><p>Équipe de quatre. Réseaux denses, convolutifs et récurrents construits de zéro sur Fashion-MNIST. Le CNN est le meilleur, avec 90,16 % sur le jeu de test. <a href="https://github.com/eng-elaahamdeny/projet-fashion-mnist-imi5">Voir le code des classifieurs</a></p></article>
+<article><h3>Barrière de parking Arduino</h3><p>Logique de commande d'une barrière à deux capteurs, réécrite à partir d'un tutoriel public pour gérer les échos manqués et les voitures qui font demi-tour. Testée en simulation. <a href="https://github.com/eng-elaahamdeny/arduino-parking-gate">Voir le code de la barrière</a></p></article></div></div></section></main>
+<section class="band" id="experience"><div class="w"><h2>Expériences</h2><div class="xp">
+<article><p class="soft">Juin à août 2026</p><div><h3>EY Tunisia</h3><p>Stagiaire innovation et IA</p></div><p>Comparaison de référentiels d'expérience collaborateur et de plateformes d'IA, puis réalisation d'un prototype d'aide à la décision avec l'API Claude et ses propres règles de notation. Proposition d'une méthode pour mesurer le confort au travail avec les capteurs du bâtiment.</p></article>
+<article><p class="soft">Mai à juillet 2026</p><div><h3>CAMMP</h3><p>Stagiaire en recherche, à distance (Pullman, États-Unis)</p></div><p>Apprentissage de Julia de zéro, puis regroupement du maillage et de la simulation dans un seul outil pour la rupture fragile (éléments finis, champ de phase). En flexion trois points, la charge maximale est à 2,7 % d'une référence publiée. Neuf simulations font ensuite varier la rigidité et la ténacité : les charges maximales suivent la loi attendue à 0,1 % près.</p></article>
+<article><p class="soft">Juin à juillet 2025</p><div><h3>Pursuit Aerospace</h3><p>Stagiaire en maintenance industrielle</p></div><p>Cartographie du magasin de pièces de rechange et contrôle de 25 % des quelque 1 310 références par rapport à l'ERP. Analyse des causes des écarts et plan d'action par phases.</p></article>
+<article><p class="soft">Juin à juillet 2024</p><div><h3>CIOK</h3><p>Stagiaire en électricité et automatisme</p></div><p>Câblage de moteurs avec l'équipe de maintenance pendant l'arrêt d'une cimenterie et réalisation de circuits simples à relais et disjoncteurs.</p></article></div></div></section>
+<section class="band pale" id="skills"><div class="w"><h2>Compétences et formation</h2><div class="sk">
+<div><h3>Simulation</h3><p>CFD avec ANSYS Fluent et GAMBIT, éléments finis, rupture par champ de phase, Gridap.jl, Gmsh, ParaView, MATLAB/Simulink</p></div>
+<div><h3>Programmation et IA</h3><p>Python, Julia, MATLAB, Git, scikit-learn, TensorFlow/Keras, PyTorch, PyTorch Geometric, OpenCV, API de LLM</p></div>
+<div><h3>CAO et FAO</h3><p>CATIA V5 avec automatisation Python et Prismatic Machining, SOLIDWORKS (certification CSWA, octobre 2024)</p></div>
+<div><h3>Instrumentation et embarqué</h3><p>Capteurs, mesure et traitement du signal, C embarqué pour STM32, Arduino</p></div>
+<div><h3>Formation</h3><p>Diplôme d'ingénieur en Instrumentation et Maintenance Industrielle, INSAT, 2022 à 2027 (prévu)</p></div>
+<div><h3>Langues et vie associative</h3><p>Anglais et français courants. Membre d'IEEE RAS et d'IEEE PES-PELS à l'INSAT, du Club INSAT Maintenance et d'AeRobotix INSAT.</p></div></div></div></section>
+<footer class="band" id="contact"><div class="w"><h2>Une machine, un procédé ou des données à améliorer ?</h2><p>Je recherche un PFE qui associe ingénierie et IA. Mon école exige une convention de stage.</p>
+<div class="mail"><a href="mailto:elaa.hamdani@insat.ucar.tn">elaa.hamdani@insat.ucar.tn</a><button id="cp" type="button" aria-live="polite">Copier l'adresse</button></div>
+<div class="ln"><a href="https://www.linkedin.com/in/elaa-hamdani">LinkedIn</a><a href="https://github.com/eng-elaahamdeny">GitHub</a></div></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),span=$('span'),f=(v,d)=>v.toLocaleString('fr',{minimumFractionDigits:d,maximumFractionDigits:d});
+let g='';for(let k=-13;k<=13;k++){if(!k)continue;const y=250+k*24,s=Math.sign(k),a=Math.abs(k);let d='';for(let x=-20;x<=1300;x+=20)d+=(d?'L':'M')+x+' '+(y+s*95*Math.exp(-a/5)*Math.exp(-(((x-900)/230)**2))).toFixed(1);g+=`<path d="${d}" stroke-opacity="${(.5-a*.022).toFixed(2)}"/>`}$('flow').innerHTML='<g fill="none" stroke="#b0315a" stroke-width="1.3">'+g+'</g>';
+const fly=()=>{const b=+span.value,h=b/2,S=b*3,AR=b*b/S,CD=.02+.25/(Math.PI*AR*.8),q=.5*1.225*4900,sw=h*.09,w=s=>`M0-3 L${s*h} ${-3+sw} V${sw} L0 0Z`;
+ $('wl').setAttribute('d',w(-1));$('wr').setAttribute('d',w(1));$('dim').setAttribute('d',`M${-h}-11.2H${h}M${-h}-11.8V-10.6M${h}-11.8V-10.6`);
+ $('so').textContent=b+' m';$('rs').textContent=S+' m²';$('ra').textContent=f(AR,1);$('rd').textContent=f(q*S*CD/1000,2)+' kN';$('rl').textContent=f(.5/CD,1)};
+span.addEventListener('input',fly);fly();
+$('cp').addEventListener('click',async e=>{const c=e.currentTarget;try{await navigator.clipboard.writeText('elaa.hamdani@insat.ucar.tn');c.textContent="Adresse copiée"}catch{c.textContent="Sélectionnez l'adresse"}setTimeout(()=>c.textContent="Copier l'adresse",2500)});
+}
+</script></body></html>
